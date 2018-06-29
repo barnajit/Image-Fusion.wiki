@@ -7,7 +7,9 @@ In this project, we are going to try to combine information from two images of t
 5. Implement 2-D Tunable Q-factor wavelet transform using the available toolbox.
 7. Implement fusion algorithm for images using implemented 2-D Tunable Q-Factor wavelet transform function.
 8. Run  **main.m**
-6. Q = 1 will work best. Can you answer why this is so? Hint: Are Harmonics which are present in signals such a speech also present in image signals?
+9. Q = 1 will work best. Can you answer why this is so? Hint: Are Harmonics which are present in signals such a speech also present in image signals?
+10. Do you think this algorithm will work for translation or rotation offset between the two input images?
+11. Do you think Fusion task can be based on classification task? Hint: Deep Learning based image fusion project will be uploaded soon.
 
 Image 1:
 
