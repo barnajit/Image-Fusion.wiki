@@ -14,6 +14,7 @@ Image 1:
 Image 2: 
 
 ![](https://github.com/barnajit/Image-Fusion/blob/master/img2.jpg)
+
 Resultant fused image: 
 
 ![](https://github.com/barnajit/Image-Fusion/blob/master/result.jpg)
