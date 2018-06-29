@@ -5,6 +5,8 @@ In this project, we are going to try to combine information from two images of t
 3. Study about 2-D Wavelet transform
 4. Study about Tunable Q-factor wavelet transform (http://eeweb.poly.edu/iselesni/TQWT/)
 5. Implement 2-D Tunable Q-factor wavelet transform using the available toolbox.
+7. Implement fusion algorithm for images using implemented 2-D Tunable Q-Factor wavelet transform function.
+8. Run  **main.m**
 6. Q = 1 will work best. Can you answer why this is so? Hint: Are Harmonics which are present in signals such a speech also present in image signals?
 
 Image 1:
