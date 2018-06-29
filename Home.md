@@ -7,6 +7,13 @@ In this project, we are going to try to combine information from two images of t
 5. Implement 2-D Tunable Q-factor wavelet transform using the available toolbox.
 6. Q = 1 will work best. Can you answer why this is so? Hint: Are Harmonics which are present in signals such a speech also present in image signals?
 
-Image 1: ![](https://github.com/barnajit/Image-Fusion/blob/master/img1.jpg)
-Image 2: ![](https://github.com/barnajit/Image-Fusion/blob/master/img2.jpg)
-Resultant fused image: ![](https://github.com/barnajit/Image-Fusion/blob/master/result.jpg)
+Image 1:
+
+ ![](https://github.com/barnajit/Image-Fusion/blob/master/img1.jpg)
+
+Image 2: 
+
+![](https://github.com/barnajit/Image-Fusion/blob/master/img2.jpg)
+Resultant fused image: 
+
+![](https://github.com/barnajit/Image-Fusion/blob/master/result.jpg)
